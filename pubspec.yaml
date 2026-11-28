@@ -1,0 +1,43 @@
+name: diamond_club
+description: "Diamond Club Vacations app."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  get: ^4.7.3
+  http: ^1.6.0
+  get_storage: ^2.1.1
+  dio: ^5.9.2
+  google_fonts: ^8.2.0
+  flutter_svg: ^2.2.4
+  cached_network_image: ^3.4.1
+  flutter_screenutil: ^5.9.3
+  url_launcher: ^6.3.0
+  image_picker: ^1.1.2
+  video_player: ^2.9.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icons/
+    - assets/images/
+    - assets/videos/
+    - assets/images/casa_nizuc/
+    - assets/images/reserve/
+    - assets/images/reserve_rooms/
+    - assets/images/reserve_dining/
+    - assets/images/reserve_pools/
